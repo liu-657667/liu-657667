@@ -22,6 +22,12 @@
 
 ### <img align="absmiddle" src="./assets/icons/rocket.svg" width="20" height="20" alt=""> 我的项目
 
+#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR 看板](https://github.com/liu-657667/dsh-github-pr-report)
+
+**少翻几个 GitHub 标签页，一眼看清自己有哪些 PR 要跟进。** 一个 DeepSeek Harness 的只读插件，按用户名汇总跨仓库公开 PR，把合并冲突、人工评审、CI 待审批和实际测试失败分开显示。读不到的详情会标为待核实，不当成通过。
+
+**[v0.1.3 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.1.3)** · JavaScript / DeepSeek Harness · MIT。用 `/github-pr-report <用户名>` 打开报告，无需调用模型；当前只支持公开数据，受 GitHub 匿名 API 限额约束。
+
 #### <img align="absmiddle" src="./assets/icons/app-window.svg" width="18" height="18" alt=""> [MacSoul](https://github.com/liu-657667/macsoul)
 
 **一个有点嘴欠的 macOS 开发者伴侣。** 把系统状态、网络线索、本地开发环境和 Codex 配额集中到原生主窗口与菜单栏，再让一个小灵魂用简短反馈表达值得关注的状态。
