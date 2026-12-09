@@ -22,18 +22,6 @@
 
 ### <img align="absmiddle" src="./assets/icons/rocket.svg" width="20" height="20" alt=""> 我的项目
 
-#### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
-
-**用彩绘玻璃的视觉语言，做一个中英双语的 RWS 塔罗文化学习工具。** 收录 78 张牌的身份结构及候选牌图，支持双语搜索、单牌和三牌练习，历史留在当前浏览器。用于文化学习与反思，不是预测工具。
-
-**[v0.1.0 · 源码发行 →](https://github.com/liu-657667/glass-arcana/releases/tag/v0.1.0)** · Vue 3 / TypeScript。未部署在线版；基础原典已完成首轮文本核对，牌图仍是候选，完整审校尚未完成。
-
-#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR 看板](https://github.com/liu-657667/dsh-github-pr-report)
-
-**少翻几个 GitHub 标签页，一眼看清自己有哪些 PR 要跟进。** 一个 DeepSeek Harness 的只读插件，按用户名汇总跨仓库公开 PR，把合并冲突、人工评审、CI 待审批和实际测试失败分开显示。读不到的详情会标为待核实，不当成通过。
-
-**[v0.1.3 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.1.3)** · JavaScript / DeepSeek Harness · MIT。用 `/github-pr-report <用户名>` 打开报告，无需调用模型；当前只支持公开数据，受 GitHub 匿名 API 限额约束。
-
 #### <img align="absmiddle" src="./assets/icons/app-window.svg" width="18" height="18" alt=""> [MacSoul](https://github.com/liu-657667/macsoul)
 
 **一个有点嘴欠的 macOS 开发者伴侣。** 把系统状态、网络线索、本地开发环境和 Codex 配额集中到原生主窗口与菜单栏，再让一个小灵魂用简短反馈表达值得关注的状态。
@@ -41,6 +29,18 @@
 当前公开预发布：**[v0.1.1-beta.1 · 下载与安装 →](https://github.com/liu-657667/macsoul/releases/tag/v0.1.1-beta.1)** · macOS 13+ · Universal DMG / ZIP
 
 这一版改进了 Codex 连接协议兼容、登录时启动、公网 IP 查询回退和字体布局。主要借助 AI 编程迭代，SwiftUI 仍在学习中。Beta 未提供 Developer ID 签名或 Apple 公证；安装说明与验证范围见发布页。
+
+#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR 看板](https://github.com/liu-657667/dsh-github-pr-report)
+
+**少翻几个 GitHub 标签页，一眼看清自己有哪些 PR 要跟进。** 一个 DeepSeek Harness 的只读插件，按用户名汇总跨仓库公开 PR，把合并冲突、人工评审、CI 待审批和实际测试失败分开显示。读不到的详情会标为待核实，不当成通过。
+
+**[v0.1.3 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.1.3)** · JavaScript / DeepSeek Harness · MIT。用 `/github-pr-report <用户名>` 打开报告，无需调用模型；当前只支持公开数据，受 GitHub 匿名 API 限额约束。
+
+#### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
+
+**用彩绘玻璃的视觉语言，做一个中英双语的 RWS 塔罗文化学习工具。** 收录 78 张牌的身份结构及候选牌图，支持双语搜索、单牌和三牌练习，历史留在当前浏览器。用于文化学习与反思，不是预测工具。
+
+**[v0.1.0 · 源码发行 →](https://github.com/liu-657667/glass-arcana/releases/tag/v0.1.0)** · Vue 3 / TypeScript。未部署在线版；基础原典已完成首轮文本核对，牌图仍是候选，完整审校尚未完成。
 
 #### <img align="absmiddle" src="./assets/icons/scan-search.svg" width="18" height="18" alt=""> [modao-prototype-inspector](https://github.com/liu-657667/modao-prototype-inspector)
 
