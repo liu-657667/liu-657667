@@ -30,6 +30,18 @@ Current public prerelease: **[v0.1.1-beta.1 · Download & installation →](http
 
 This release improves Codex protocol compatibility, launch at login, public IP query fallback, and typography and layout. I develop it mainly with AI coding assistance and am still learning SwiftUI. The Beta has no Developer ID signing or Apple notarization; see the release notes for installation instructions and validation scope.
 
+#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR Report](https://github.com/liu-657667/dsh-github-pr-report)
+
+**See which PRs need your attention without switching tabs.** A read-only DeepSeek Harness dashboard for public PRs across repositories. It distinguishes merge conflicts, reviews, CI awaiting maintainer approval, and actual test failures. Details it cannot verify are marked as unknown.
+
+**[v0.2.1 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.2.1)** · JavaScript / DeepSeek Harness · MIT. Open the dashboard in the DSH sidebar, enter a GitHub username, and click Refresh. The `/github-pr-report <username>` command still works. No model is used; GitHub's unauthenticated API rate limits apply.
+
+#### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
+
+**Explore RWS tarot as a cultural learning and reflection tool through stained-glass-inspired visuals.** The bilingual prototype covers 78 cards with candidate art, Chinese and English search, single-card and three-card exercises, and history stored in the browser. It is not a prediction tool.
+
+**[v0.1.0 · Source release →](https://github.com/liu-657667/glass-arcana/releases/tag/v0.1.0)** · Vue 3 / TypeScript. Not deployed online. The core text has had a first review; the artwork is provisional and full review is ongoing.
+
 #### <img align="absmiddle" src="./assets/icons/scan-search.svg" width="18" height="18" alt=""> [modao-prototype-inspector](https://github.com/liu-657667/modao-prototype-inspector)
 
 **From a Modao share link to structured visual evidence.** A Python / Codex skill that scans the page tree, captures screenshots and page-switch evidence, and produces a session manifest for reviewing and analyzing prototypes.
