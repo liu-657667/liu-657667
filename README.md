@@ -34,7 +34,7 @@
 
 **少翻几个 GitHub 标签页，一眼看清自己有哪些 PR 要跟进。** 一个 DeepSeek Harness 的只读插件，按用户名汇总跨仓库公开 PR，把合并冲突、人工评审、CI 待审批和实际测试失败分开显示。读不到的详情会标为待核实，不当成通过。
 
-**[v0.1.3 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.1.3)** · JavaScript / DeepSeek Harness · MIT。用 `/github-pr-report <用户名>` 打开报告，无需调用模型；当前只支持公开数据，受 GitHub 匿名 API 限额约束。
+**[v0.2.1 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.2.1)** · JavaScript / DeepSeek Harness · MIT。从 DSH 侧边栏打开「GitHub PR 看板」，输入用户名后点「刷新」；仍支持 `/github-pr-report <用户名>`，无需调用模型；当前只支持公开数据，受 GitHub 匿名 API 限额约束。
 
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 
