@@ -50,12 +50,12 @@
 
 ### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> 开源协作
 
-以下是我提交并已合并的部分工作；链接可直接查看具体改动。
+以下是我的部分开源贡献，点开链接可查看具体改动。
 
 | 项目 | 我参与的改进 |
 | :--- | :--- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 修复 `/think extra high` 思考级别别名解析，并补充回归测试 [#197085](https://github.com/openclaw/openclaw/pull/197085)。<br>让 Agent 工具支持 Workboard 短卡片 ID，并通过索引查找避免扫描整块看板 [#206263](https://github.com/openclaw/openclaw/pull/206263)（已合并）。<br>修复配置 Ollama `keep_alive` 后丢失自动发现的上下文上限的问题，并保留显式上下文设置的优先级 [#211934](https://github.com/openclaw/openclaw/pull/211934)（已合并）。 |
-| [AgentScope Java](https://github.com/agentscope-ai/agentscope-java) | 修复沙箱关闭后每日记忆无法归档的问题，保留按用户隔离，并补充回归测试 [#4261](https://github.com/agentscope-ai/agentscope-java/pull/4261)（已合并）。 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 修复 Android 聊天输入区的麦克风授权弹窗过早超时；在 Android 16 模拟器验证等待 25 秒后授权仍可开始录音 [#207439](https://github.com/openclaw/openclaw/pull/207439)。<br>修复 HWPX 附件被保存为 `.zip` 的问题，保留原始文件内容及普通 ZIP 的处理方式 [#215484](https://github.com/openclaw/openclaw/pull/215484)。<br>修复 `/think extra high` 思考级别别名解析，并补充回归测试 [#197085](https://github.com/openclaw/openclaw/pull/197085)。<br>让 Agent 工具支持 Workboard 短卡片 ID，并通过索引查找避免扫描整块看板 [#206263](https://github.com/openclaw/openclaw/pull/206263)。<br>修复配置 Ollama `keep_alive` 后丢失自动发现的上下文上限的问题，并保留显式上下文设置的优先级 [#211934](https://github.com/openclaw/openclaw/pull/211934)。 |
+| [AgentScope Java](https://github.com/agentscope-ai/agentscope-java) | 修复沙箱关闭后每日记忆无法归档的问题，保留按用户隔离，并补充回归测试 [#4261](https://github.com/agentscope-ai/agentscope-java/pull/4261)。 |
 | [紫微斗数 / ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | 修复开源 Demo 的重复时间导航与长解读面板滚动，并补充布局回归测试 [#91](https://github.com/Renhuai123/ziwei-doushu/pull/91)。 |
 | [SOFAStack / SOFA Serverless](https://github.com/sofastack/sofa-serverless) | Go / Kubernetes 模块控制器：模块部署行为 [#118](https://github.com/sofastack/sofa-serverless/pull/118)、Pod 模块实例统计 [#208](https://github.com/sofastack/sofa-serverless/pull/208)、分组发布幂等处理 [#406](https://github.com/sofastack/sofa-serverless/pull/406)，以及 CI 与测试改进。上游仓库已归档。 |
 | [Koupleless / arkctl](https://github.com/koupleless/arkctl) | Go CLI 的错误提示 [#1](https://github.com/koupleless/arkctl/pull/1) 与默认帮助输出 [#6](https://github.com/koupleless/arkctl/pull/6)；另向 [Koupleless](https://github.com/koupleless/koupleless/pull/61) 提交了 CI 修复。 |
