@@ -8,7 +8,7 @@
 
 <img align="absmiddle" src="./assets/icons/map-pin.svg" width="20" height="20" alt=""> Shanghai · <img align="absmiddle" src="./assets/tech/java-badge.svg" width="22" height="22" alt=""> Java · <img align="absmiddle" src="./assets/tech/go-badge.svg" width="22" height="22" alt=""> Go · <img align="absmiddle" src="./assets/tech/python-badge.svg" width="22" height="22" alt=""> Python
 
-<img align="absmiddle" src="./assets/icons/compass.svg" width="20" height="20" alt=""> **[个人网站 →](https://liu-657667.github.io/)** · [开源贡献](https://github.com/pulls?q=is%3Apr+author%3Aliu-657667)
+<img align="absmiddle" src="./assets/icons/compass.svg" width="20" height="20" alt=""> **[个人网站 · 水墨版 →](https://liu-657667.github.io/)** · [开源贡献](https://github.com/pulls?q=is%3Apr+author%3Aliu-657667)
 
 </div>
 
@@ -36,7 +36,7 @@
 
 **[v0.3.2 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.2)** · JavaScript / DeepSeek Harness · MIT。在 DSH 侧边栏查看未读变化、待处理和等待中的 PR。从本机 `gh` 识别账号，或手动输入一次，重开可直接查看上次报告；仍支持 `/github-pr-report <用户名>`。只读公开数据，不调用模型，受 GitHub 匿名 API 限额约束。
 
-**水墨界面预览：[v0.3.3-beta.1 实拍 →](https://liu-657667.github.io/#dsh-github-pr-report)**。新版以「尺素」为题，换上宣纸、淡墨和山水；正式安装包仍为 v0.3.2。
+**[尺素 · 水墨项目页 →](https://liu-657667.github.io/dsh-github-pr-report/)** 可看 v0.3.3-beta.1 实拍和安装说明。正式安装包仍为 v0.3.2。
 
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 

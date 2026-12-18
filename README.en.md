@@ -8,7 +8,7 @@
 
 <img align="absmiddle" src="./assets/icons/map-pin.svg" width="20" height="20" alt=""> Shanghai · <img align="absmiddle" src="./assets/tech/java-badge.svg" width="22" height="22" alt=""> Java · <img align="absmiddle" src="./assets/tech/go-badge.svg" width="22" height="22" alt=""> Go · <img align="absmiddle" src="./assets/tech/python-badge.svg" width="22" height="22" alt=""> Python
 
-<img align="absmiddle" src="./assets/icons/compass.svg" width="20" height="20" alt=""> **[Personal website →](https://liu-657667.github.io/)** · [Open source contributions](https://github.com/pulls?q=is%3Apr+author%3Aliu-657667)
+<img align="absmiddle" src="./assets/icons/compass.svg" width="20" height="20" alt=""> **[Personal website · Ink wash →](https://liu-657667.github.io/)** · [Open source contributions](https://github.com/pulls?q=is%3Apr+author%3Aliu-657667)
 
 </div>
 
@@ -36,7 +36,7 @@ This release improves Codex protocol compatibility, launch at login, public IP q
 
 **[v0.3.2 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.2)** · JavaScript / DeepSeek Harness · MIT. Use the DSH sidebar inbox to see unread changes, action items, and waiting checks. Pick up your account from local `gh` or enter a username once. Reopen to see the last report. The `/github-pr-report <username>` command still works. Public data only; no model is used, and GitHub’s unauthenticated API rate limits apply.
 
-**Ink-on-paper preview: [v0.3.3-beta.1 screenshot →](https://liu-657667.github.io/#dsh-github-pr-report)**. The Chisu redesign brings rice-paper textures and ink-wash landscapes to the inbox. The stable download remains v0.3.2.
+**[Chisu · Ink-wash project page →](https://liu-657667.github.io/dsh-github-pr-report/)** See the v0.3.3-beta.1 screenshot and installation guide. The stable download remains v0.3.2.
 
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 
