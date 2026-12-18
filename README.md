@@ -36,6 +36,8 @@
 
 **[v0.3.2 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.2)** · JavaScript / DeepSeek Harness · MIT。在 DSH 侧边栏查看未读变化、待处理和等待中的 PR。从本机 `gh` 识别账号，或手动输入一次，重开可直接查看上次报告；仍支持 `/github-pr-report <用户名>`。只读公开数据，不调用模型，受 GitHub 匿名 API 限额约束。
 
+**水墨界面预览：[v0.3.3-beta.1 实拍 →](https://liu-657667.github.io/#dsh-github-pr-report)**。新版以「尺素」为题，换上宣纸、淡墨和山水；正式安装包仍为 v0.3.2。
+
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 
 **用彩绘玻璃的视觉语言，做一个中英双语的 RWS 塔罗文化学习工具。** 收录 78 张牌的身份结构及候选牌图，支持双语搜索、单牌和三牌练习，历史留在当前浏览器。用于文化学习与反思，不是预测工具。
