@@ -34,7 +34,7 @@ This release improves Codex protocol compatibility, launch at login, public IP q
 
 **See which PRs need your attention without switching tabs.** A read-only DeepSeek Harness dashboard for public PRs across repositories. It distinguishes merge conflicts, reviews, CI awaiting maintainer approval, and actual test failures. Details it cannot verify are marked as unknown.
 
-**[v0.3.3 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.3)** · JavaScript / DeepSeek Harness · MIT. Use the DSH sidebar inbox to see unread changes, action items, and waiting checks. Pick up your account from local `gh` or enter a username once. Reopen to see the last report. The `/github-pr-report <username>` command still works. Public data only; no model is used, and GitHub’s unauthenticated API rate limits apply.
+**[v0.3.4 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.4)** · JavaScript / DeepSeek Harness · MIT. Use the DSH sidebar inbox to see unread changes, action items, and waiting checks. Pick up your account from local `gh` or enter a username once. Reopen to see the last report. The `/github-pr-report <username>` command still works. Partial refreshes preserve unread changes, show independent verification times, and respect cooldown deadlines. Public data only; no model is used, and GitHub’s unauthenticated API rate limits apply.
 
 **[Chisu · Ink-wash project page →](https://liu-657667.github.io/dsh-github-pr-report/)** See the ink-wash dashboard and installation guide.
 
