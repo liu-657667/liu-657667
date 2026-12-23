@@ -30,13 +30,13 @@ Current public prerelease: **[v0.1.1-beta.1 · Download & installation →](http
 
 This release improves Codex protocol compatibility, launch at login, public IP query fallback, and typography and layout. I develop it mainly with AI coding assistance and am still learning SwiftUI. The Beta has no Developer ID signing or Apple notarization; see the release notes for installation instructions and validation scope.
 
-#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR Report](https://github.com/liu-657667/dsh-github-pr-report)
+#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [Silkletter · 尺素](https://github.com/liu-657667/dsh-github-pr-report)
 
-**See which PRs need your attention without switching tabs.** A read-only DeepSeek Harness dashboard for public PRs across repositories. It distinguishes merge conflicts, reviews, CI awaiting maintainer approval, and actual test failures. Details it cannot verify are marked as unknown.
+**A single sheet for your development day.** A read-only GitHub workbench for DeepSeek Harness, bringing public PR changes, review and CI status, merge conflicts, and repository observations into one place.
 
-**[v0.3.4 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.4)** · JavaScript / DeepSeek Harness · MIT. Use the DSH sidebar inbox to see unread changes, action items, and waiting checks. Pick up your account from local `gh` or enter a username once. Reopen to see the last report. The `/github-pr-report <username>` command still works. Partial refreshes preserve unread changes, show independent verification times, and respect cooldown deadlines. Public data only; no model is used, and GitHub’s unauthenticated API rate limits apply.
+**[v0.4.0 · Download and install →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.4.0)** · JavaScript / DeepSeek Harness · MIT. Adds independent read-only checks of host worktrees, cached upstream refs and public forks, pagination, and cached search. Keeps the account, unread items, verification times, rate-limit cooldown and `/github-pr-report <username>` command. CI diagnostics (v0.5) and weekly reports (v0.6) remain planned. Public data only; no model calls.
 
-**[Chisu · Ink-wash project page →](https://liu-657667.github.io/dsh-github-pr-report/)** See the ink-wash dashboard and installation guide.
+**[Silkletter · Ink-wash project page →](https://liu-657667.github.io/dsh-github-pr-report/)** View the new interface and installation guide.
 
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 

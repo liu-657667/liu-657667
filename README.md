@@ -30,13 +30,13 @@
 
 这一版改进了 Codex 连接协议兼容、登录时启动、公网 IP 查询回退和字体布局。主要借助 AI 编程迭代，SwiftUI 仍在学习中。Beta 未提供 Developer ID 签名或 Apple 公证；安装说明与验证范围见发布页。
 
-#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [DSH GitHub PR 看板](https://github.com/liu-657667/dsh-github-pr-report)
+#### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="18" height="18" alt=""> [尺素 · Silkletter](https://github.com/liu-657667/dsh-github-pr-report)
 
-**少翻几个 GitHub 标签页，一眼看清自己有哪些 PR 要跟进。** 一个 DeepSeek Harness 的只读插件，按用户名汇总跨仓库公开 PR，把合并冲突、人工评审、CI 待审批和实际测试失败分开显示。读不到的详情会标为待核实，不当成通过。
+**一纸尽览开发日常。** DeepSeek Harness 的只读 GitHub 开发助手，从收件箱到仓库工作台，集中查看公开 PR 变化、合并冲突、人工评审和 CI 状态。
 
-**[v0.3.4 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.3.4)** · JavaScript / DeepSeek Harness · MIT。在 DSH 侧边栏查看未读变化、待处理和等待中的 PR。从本机 `gh` 识别账号，或手动输入一次，重开可直接查看上次报告；仍支持 `/github-pr-report <用户名>`。部分刷新失败时保留未读，显示分项核验时间并遵守限流冷却。只读公开数据，不调用模型，受 GitHub 匿名 API 限额约束。
+**[v0.4.0 · 下载与安装 →](https://github.com/liu-657667/dsh-github-pr-report/releases/tag/v0.4.0)** · JavaScript / DeepSeek Harness · MIT。新增本地工作区、缓存上游与公开 Fork 的独立只读核验、分页和缓存搜索；保留账号、未读、分项核验时间、限流冷却和 `/github-pr-report <用户名>`。CI 诊断（v0.5）与开发周报（v0.6）为路线图入口。只读公开数据，不调用模型。
 
-**[尺素 · 水墨项目页 →](https://liu-657667.github.io/dsh-github-pr-report/)** 查看水墨界面实拍和安装说明。
+**[尺素 · Silkletter 水墨项目页 →](https://liu-657667.github.io/dsh-github-pr-report/)** 查看新版界面与安装说明。
 
 #### <img align="absmiddle" src="./assets/icons/layers.svg" width="18" height="18" alt=""> [Glass Arcana · 琉璃秘典](https://github.com/liu-657667/glass-arcana)
 
